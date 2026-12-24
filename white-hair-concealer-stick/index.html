@@ -1,4 +1,3 @@
-<!-- MatjarFlow Meta | Product: White Hair Concealer Stick | SKU: cod274-Ant | Country: Madagascar | Currency: AR | Price: 140000 -->
 <!-- MatjarFlow | Product: White Hair Concealer Stick | SKU: cod274-Ant | Country: Madagascar | Currency: AR | Price: 140000 -->
 <!DOCTYPE html>
 <html lang="fr">
@@ -647,24 +646,172 @@
     }
     .phone-wrap input { border-radius: 0 10px 10px 0; }
     .form-note { text-align: center; font-size: 11.5px; color: var(--subtle); margin-top: 8px; }
-    .success-box {
+    /* === Exact Reference Thank You Page View === */
+    .modal-backdrop.is-success {
+      background: #eef1f4 !important;
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+      padding: 16px !important;
+      align-items: center !important;
+      justify-content: center !important;
+      overflow-y: auto !important;
+    }
+    .modal-backdrop.is-success .modal-card {
+      max-width: 460px;
+      width: 100%;
+      border-radius: 16px;
+      box-shadow: 0 25px 50px -12px rgba(15, 23, 42, 0.25);
+      max-height: none;
+      overflow: visible;
+      margin: auto;
+      padding: 24px;
+      background: #ffffff;
+    }
+    .modal-backdrop.is-success .modal-close,
+    .modal-backdrop.is-success .modal-title {
+      display: none !important;
+    }
+    .ty-view {
       display: none;
       text-align: center;
-      padding: 20px 10px;
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     }
-    .success-box.show { display: block; }
-    .success-icon {
-      width: 58px;
-      height: 58px;
+    .ty-view.show { display: block; }
+    .ty-check {
+      width: 56px;
+      height: 56px;
+      margin: 0 auto 12px;
       border-radius: 999px;
-      background: var(--green-soft);
-      color: var(--green);
-      font-size: 28px;
-      display: inline-flex;
+      background: #d1fae5;
+      color: #059669;
+      font-size: 30px;
+      font-weight: 900;
+      display: flex;
       align-items: center;
       justify-content: center;
+      line-height: 1;
+    }
+    .ty-title {
+      font-size: 24px;
+      font-weight: 900;
+      color: #0f172a;
+      margin: 0;
+      line-height: 1.2;
+    }
+    .ty-subtitle {
+      font-size: 14px;
+      font-weight: 600;
+      color: #475569;
+      margin: 4px 0 0;
+    }
+    .ty-alert {
+      margin-top: 16px;
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-radius: 12px;
+      padding: 12px;
+      font-size: 12px;
+      color: #78350f;
+      line-height: 1.45;
+    }
+    .ty-alert strong { display: block; font-weight: 700; margin-bottom: 2px; }
+    .ty-alert span { font-weight: 400; }
+    .ty-summary {
+      margin-top: 16px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 14px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-align: left;
+    }
+    .ty-summary img {
+      width: 56px;
+      height: 56px;
+      border-radius: 8px;
+      object-fit: contain;
+      background: #ffffff;
+      padding: 4px;
+      border: 1px solid #e2e8f0;
+      flex-shrink: 0;
+    }
+    .ty-summary-info {
+      flex: 1;
+      min-width: 0;
+    }
+    .ty-summary-title {
+      font-size: 13px;
+      font-weight: 800;
+      color: #0f172a;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      margin-bottom: 2px;
+    }
+    .ty-summary-meta {
+      font-size: 12px;
+      color: #475569;
+      line-height: 1.4;
+    }
+    .ty-summary-price {
+      font-size: 18px;
+      font-weight: 900;
+      color: #0f172a;
+      text-align: right;
+      flex-shrink: 0;
+      white-space: nowrap;
+    }
+    .ty-cash {
+      margin-top: 12px;
+      font-size: 12px;
+      font-weight: 700;
+      color: #047857;
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+      border-radius: 8px;
+      padding: 8px 12px;
+    }
+    .ty-steps {
+      margin-top: 20px;
+      text-align: left;
+      font-size: 12px;
+    }
+    .ty-steps-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: #64748b;
+      font-weight: 700;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #e2e8f0;
       margin-bottom: 10px;
     }
+    .ty-step {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .ty-step:last-child { margin-bottom: 0; }
+    .ty-badge {
+      width: 20px;
+      height: 20px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .ty-badge.done { background: #059669; color: #ffffff; }
+    .ty-badge.now { background: #f59e0b; color: #ffffff; }
+    .ty-badge.next { background: #e2e8f0; color: #334155; }
+    .ty-step-title { font-weight: 700; color: #0f172a; line-height: 1.35; }
+    .ty-step-sub { font-size: 11.5px; color: #64748b; margin-top: 1px; }
   </style>
 </head>
 <body>
@@ -981,11 +1128,61 @@
         </form>
       </div>
 
-      <div class="success-box" id="orderSuccess">
-        <div class="success-icon">✓</div>
-        <h3 style="font-size:20px;font-weight:900;color:var(--navy);margin-bottom:6px;">Commande confirmée !</h3>
-        <p style="font-size:13.5px;color:var(--muted);margin-bottom:14px;">Merci <strong id="okName"></strong> ! Nous avons bien reçu votre commande (<strong id="okPack"></strong>). Notre équipe vous appellera très bientôt.</p>
-        <button class="btn-cta" onclick="closeOrderModal()">Fermer</button>
+      <div class="ty-view" id="orderSuccess">
+        <div class="ty-check">✓</div>
+        <h2 class="ty-title">Merci !</h2>
+        <p class="ty-subtitle">Votre commande a été reçue 📦</p>
+
+        <div class="ty-alert">
+          <strong>📞 Nous vous appellerons en moins de 24 heures</strong>
+          <span>Répondez à l'appel, même si c'est un numéro inconnu.</span>
+        </div>
+
+        <div class="ty-summary">
+          <img id="confirm-img" src="" alt="CAIGAIBAI" />
+          <div class="ty-summary-info">
+            <div class="ty-summary-title" id="confirm-product">1 Unité — CAIGAIBAI</div>
+            <div class="ty-summary-meta" id="confirm-phone">Votre numéro : +261 ...</div>
+            <div class="ty-summary-meta" id="confirm-location">Antananarivo</div>
+          </div>
+          <div class="ty-summary-price" id="confirm-price">140 000 Ar</div>
+        </div>
+
+        <div class="ty-cash" id="confirm-cash-note">💵 Préparez 140 000 Ar pour le livreur</div>
+
+        <div class="ty-steps">
+          <div class="ty-steps-head">
+            <span>Suivez votre commande</span>
+            <span>📦 → 🏠</span>
+          </div>
+          <div class="ty-step">
+            <div class="ty-badge done">✓</div>
+            <div>
+              <div class="ty-step-title">Commande reçue</div>
+            </div>
+          </div>
+          <div class="ty-step">
+            <div class="ty-badge now">📞</div>
+            <div>
+              <div class="ty-step-title">Appel de confirmation MAINTENANT</div>
+              <div class="ty-step-sub">Dans les prochaines 24 h — répondez !</div>
+            </div>
+          </div>
+          <div class="ty-step">
+            <div class="ty-badge next">🚚</div>
+            <div>
+              <div class="ty-step-title">Livraison gratuite</div>
+              <div class="ty-step-sub">1 à 3 jours ouvrables</div>
+            </div>
+          </div>
+          <div class="ty-step">
+            <div class="ty-badge next">💵</div>
+            <div>
+              <div class="ty-step-title">Payez à la réception de votre commande</div>
+              <div class="ty-step-sub">Espèces ou Mobile Money</div>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </div>
@@ -995,7 +1192,7 @@
     const PRODUCT_NAME = "CAIGAIBAI Peigne Colorant Instantané";
     const SKU = "CAIGAIBAI-STICK-MG";
     const COUNTRY = "Madagascar";
-    const CURRENCY = "AR";
+    const CURRENCY = "MGA";
     const CURRENCY_SYM = "Ar";
     const PHONE_CODE = "+261";
     const WEB_APP_URL = ""; // ← لصق هنا رابط /exec ديال Google Apps Script (أو خليه MatjarFlow يعمرو أوتوماتيكياً)
@@ -1068,7 +1265,9 @@
       document.getElementById("orderModal").classList.add("open");
       document.body.style.overflow = "hidden";
     }
+    let orderCompleted = false;
     function closeOrderModal() {
+      if (orderCompleted) return;
       document.getElementById("orderModal").classList.remove("open");
       document.body.style.overflow = "";
     }
@@ -1110,11 +1309,28 @@
       };
 
       const done = function () {
-        document.getElementById("okName").textContent = name;
-        document.getElementById("okPack").textContent = b.title + " — " + fmt(b.price);
+        orderCompleted = true;
+        document.getElementById("confirm-img").src = b.img || "";
+        document.getElementById("confirm-product").textContent = b.title + " — " + PRODUCT_NAME;
+        document.getElementById("confirm-phone").textContent = "Votre numéro : " + PHONE_CODE + " " + rawPhone;
+        document.getElementById("confirm-location").textContent = city;
+        document.getElementById("confirm-price").textContent = fmt(b.price);
+        document.getElementById("confirm-cash-note").textContent = "💵 Préparez " + fmt(b.price) + " pour le livreur";
+
+        const shell = document.querySelector(".page-shell");
+        if (shell) shell.style.display = "none";
+        const sticky = document.querySelector(".sticky-bar");
+        if (sticky) sticky.style.display = "none";
+        document.body.style.paddingBottom = "0";
+        document.body.style.overflow = "";
+
+        const modal = document.getElementById("orderModal");
+        modal.classList.add("open", "is-success");
         document.getElementById("orderFormWrap").style.display = "none";
         document.getElementById("orderSuccess").classList.add("show");
         document.getElementById("codForm").reset();
+        window.scrollTo(0, 0);
+
         btn.disabled = false;
         btn.querySelector("span").textContent = "COMMANDER MAINTENANT · PAIEMENT À LA LIVRAISON";
         if (typeof fbq === "function") fbq("track", "Purchase", { value: b.price, currency: CURRENCY });
